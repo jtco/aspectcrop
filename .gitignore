@@ -1,0 +1,11 @@
+# Build artifacts (rebuilt by build.sh — not tracked, see Releases for downloads)
+/build/
+/AspectCrop.app
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
